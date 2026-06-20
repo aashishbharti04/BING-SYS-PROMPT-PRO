@@ -1,0 +1,23 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bing Sydney System Prompt — Pro analysis">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#06120f"/><stop offset="0.5" stop-color="#08201c"/><stop offset="1" stop-color="#06120f"/></linearGradient>
+    <linearGradient id="title" x1="190" y1="110" x2="760" y2="190" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#2dd4bf"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <ellipse cx="640" cy="150" rx="520" ry="200" fill="url(#glow)"/>
+  <!-- chat-spark mark -->
+  <g transform="translate(108,150)"><path d="M-30 -22 H22 a8 8 0 0 1 8 8 V14 a8 8 0 0 1 -8 8 H-2 l-20 16 V22 H-30 a8 8 0 0 1 -8 -8 V-14 a8 8 0 0 1 8 -8 Z" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linejoin="round"/></g>
+  <text x="184" y="150" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="80" font-weight="800" letter-spacing="1" fill="url(#title)">BING</text>
+  <text x="188" y="196" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="3" fill="#aee5dd">&#8220;SYDNEY&#8221;&#160;SYSTEM&#160;PROMPT&#160;&#183;&#160;PRO&#160;ANALYSIS</text>
+  <line x1="188" y1="222" x2="860" y2="222" stroke="#15332c" stroke-width="1.5"/>
+  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600">
+    <g transform="translate(188,244)"><rect width="150" height="34" rx="17" fill="#0c1f1a" stroke="#1f4a40"/><text x="75" y="22" text-anchor="middle" fill="#22d3ee">ANNOTATED</text></g>
+    <g transform="translate(350,244)"><rect width="140" height="34" rx="17" fill="#0c1f1a" stroke="#1f4a40"/><text x="70" y="22" text-anchor="middle" fill="#2dd4bf">CHEAT SHEET</text></g>
+    <g transform="translate(502,244)"><rect width="208" height="34" rx="17" fill="#0c1f1a" stroke="#1f4a40"/><text x="104" y="22" text-anchor="middle" fill="#86efac">EXTRACTION NOTE</text></g>
+  </g>
+  <g transform="translate(1010,96)" font-family="'Segoe UI',Helvetica,Arial,sans-serif"><rect width="184" height="128" rx="14" fill="#0c1f1a" stroke="#1f4a40"/><text x="92" y="36" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1" fill="#86efac">✓ AUTHENTIC</text><text x="92" y="74" text-anchor="middle" font-size="27" font-weight="800" fill="#ffffff">Sydney</text><text x="92" y="102" text-anchor="middle" font-size="13" font-weight="500" fill="#6f8a82">early 2023</text></g>
+</svg>
